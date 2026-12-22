@@ -11,5 +11,7 @@ urlpatterns = [
     path("reviews/", include("reviews.urls")),
 ]
 
-if settings.DEBUG:
-    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+# The project ships its demo poster, actor, and gallery images in `media/`.
+# Serve these public files on Railway too, where DEBUG is disabled. User uploads
+# for a public production service should use object storage instead.
+urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT, insecure=True)
