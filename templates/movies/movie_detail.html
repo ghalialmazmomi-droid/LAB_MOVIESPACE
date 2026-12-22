@@ -1,6 +1,10 @@
 {% extends 'base.html' %}
 {% load static %}
 {% block title %}{{ movie.title }} — MovieSpace{% endblock %}
+{% block og_title %}{{ movie.title }} — MovieSpace{% endblock %}
+{% block og_description %}{{ movie.description|truncatechars:180 }}{% endblock %}
+{% block twitter_title %}{{ movie.title }} — MovieSpace{% endblock %}
+{% block twitter_description %}{{ movie.description|truncatechars:180 }}{% endblock %}
 {% block content %}
 <div class="detail-page">
     <div class="detail-toolbar">

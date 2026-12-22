@@ -1,6 +1,10 @@
 {% extends 'base.html' %}
 {% load static %}
 {% block title %}{{ actor.name }} — MovieSpace{% endblock %}
+{% block og_title %}{{ actor.name }} — MovieSpace{% endblock %}
+{% block og_description %}{{ actor.bio|default:"Actor in the MovieSpace collection."|truncatechars:180 }}{% endblock %}
+{% block twitter_title %}{{ actor.name }} — MovieSpace{% endblock %}
+{% block twitter_description %}{{ actor.bio|default:"Actor in the MovieSpace collection."|truncatechars:180 }}{% endblock %}
 {% block content %}
         <p class="back-link"><a href="{% url 'movies:home' %}">← Back to films</a></p>
         {% if perms.actors.change_actor or perms.actors.delete_actor %}
