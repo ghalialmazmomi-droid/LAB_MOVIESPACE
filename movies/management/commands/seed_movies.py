@@ -122,56 +122,56 @@ REMOTE_MOVIE_GALLERY = {
 FILMS = [
     {
         "title": "Inception", "year": 2010, "category": "Sci-Fi", "rating": "PG-13",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
         "description": "A skilled thief enters dreams to steal secrets, then takes on a dangerous mission to plant an idea in someone's mind.",
         "director": "Christopher Nolan",
         "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page", "Tom Hardy", "Ken Watanabe", "Marion Cotillard"],
     },
     {
         "title": "Interstellar", "year": 2014, "category": "Sci-Fi", "rating": "PG-13",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTcyMjEzNzcwNV5BMl5BanBnXkFtZTgwODM2Mjk0MzE%40._V1_FMjpg_UY576_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
         "description": "A team of explorers travels beyond this galaxy to discover whether humanity has a future among the stars.",
         "director": "Christopher Nolan",
         "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain", "Michael Caine", "Timothée Chalamet", "Mackenzie Foy"],
     },
     {
         "title": "The Dark Knight", "year": 2008, "category": "Crime", "rating": "PG-13",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
         "description": "Batman, Lieutenant Gordon, and Harvey Dent try to protect Gotham as the Joker spreads chaos through the city.",
         "director": "Christopher Nolan",
         "cast": ["Christian Bale", "Heath Ledger", "Aaron Eckhart", "Michael Caine", "Gary Oldman", "Morgan Freeman"],
     },
     {
         "title": "Joker", "year": 2019, "category": "Drama", "rating": "18+",
-        "poster": "https://m.media-amazon.com/images/M/MV5BNGVjNWI4ZGUtNzE0MS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
         "description": "In 1980s Gotham, a struggling comedian faces rejection and isolation as his life spirals into chaos.",
         "director": "Todd Phillips",
         "cast": ["Joaquin Phoenix", "Robert De Niro", "Zazie Beetz", "Frances Conroy"],
     },
     {
         "title": "Parasite", "year": 2019, "category": "Thriller", "rating": "16+",
-        "poster": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
         "description": "A poor family gradually enters the lives of a wealthy household, with unexpected consequences for both families.",
         "director": "Bong Joon Ho",
         "cast": ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong", "Choi Woo-shik", "Park So-dam"],
     },
     {
         "title": "Django Unchained", "year": 2012, "category": "Western", "rating": "18+",
-        "poster": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
         "description": "A freed man joins a bounty hunter on a journey to rescue his wife from a Mississippi plantation owner.",
         "director": "Quentin Tarantino",
         "cast": ["Jamie Foxx", "Christoph Waltz", "Leonardo DiCaprio", "Kerry Washington", "Samuel L. Jackson"],
     },
     {
         "title": "The Matrix", "year": 1999, "category": "Sci-Fi", "rating": "18+",
-        "poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
         "description": "A computer hacker discovers that reality is a simulated world and joins a rebellion against the machines.",
         "director": "Lana and Lilly Wachowski",
         "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss", "Hugo Weaving", "Joe Pantoliano"],
     },
     {
         "title": "The Godfather", "year": 1972, "category": "Crime", "rating": "18+",
-        "poster": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
         "description": "The aging head of a crime family passes control of his empire to his reluctant youngest son.",
         "director": "Francis Ford Coppola",
         "cast": ["Marlon Brando", "Al Pacino", "James Caan", "Diane Keaton", "Robert Duvall"],
@@ -198,7 +198,9 @@ class Command(BaseCommand):
             for name in item["cast"]:
                 actor, _ = Actor.objects.get_or_create(name=name)
                 avatar_url = ACTOR_IMAGES.get(name)
-                if avatar_url and actor.avatar_url != avatar_url:
+                # Django URLField defaults to max_length=200. Ignore sources that
+                # exceed the database column instead of aborting the whole seed.
+                if avatar_url and len(avatar_url) <= 200 and actor.avatar_url != avatar_url:
                     actor.avatar_url = avatar_url
                     actor.save(update_fields=["avatar_url"])
                 slug = re.sub(
@@ -225,6 +227,8 @@ class Command(BaseCommand):
                         defaults={"image": f"movies/gallery/{filename}"},
                     )
             for caption, image_url in REMOTE_MOVIE_GALLERY.get(item["title"], []):
+                if len(image_url) > 200:
+                    continue
                 MovieImage.objects.update_or_create(
                     movie=movie,
                     caption=caption,
