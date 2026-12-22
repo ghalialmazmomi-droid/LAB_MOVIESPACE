@@ -1,9 +1,12 @@
 from django.contrib import admin
 from django.conf import settings
-from django.conf.urls.static import static
-from django.urls import include, path
+from django.urls import include, path, re_path
+from django.views.static import serve
 
 urlpatterns = [
+    # The repository includes demo posters, actor photos, and gallery images.
+    # Expose those files in production as well as in local development.
+    re_path(r"^media/(?P<path>.*)$", serve, {"document_root": settings.MEDIA_ROOT}),
     path("admin/", admin.site.urls),
     path("accounts/", include("accounts.urls")),
     path("", include("movies.urls")),
@@ -11,7 +14,3 @@ urlpatterns = [
     path("reviews/", include("reviews.urls")),
 ]
 
-# The project ships its demo poster, actor, and gallery images in `media/`.
-# Serve these public files on Railway too, where DEBUG is disabled. User uploads
-# for a public production service should use object storage instead.
-urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT, insecure=True)
