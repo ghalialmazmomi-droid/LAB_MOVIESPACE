@@ -198,7 +198,9 @@ class Command(BaseCommand):
             for name in item["cast"]:
                 actor, _ = Actor.objects.get_or_create(name=name)
                 avatar_url = ACTOR_IMAGES.get(name)
-                if avatar_url and actor.avatar_url != avatar_url:
+                # Django URLField defaults to max_length=200. Ignore sources that
+                # exceed the database column instead of aborting the whole seed.
+                if avatar_url and len(avatar_url) <= 200 and actor.avatar_url != avatar_url:
                     actor.avatar_url = avatar_url
                     actor.save(update_fields=["avatar_url"])
                 slug = re.sub(
@@ -225,6 +227,8 @@ class Command(BaseCommand):
                         defaults={"image": f"movies/gallery/{filename}"},
                     )
             for caption, image_url in REMOTE_MOVIE_GALLERY.get(item["title"], []):
+                if len(image_url) > 200:
+                    continue
                 MovieImage.objects.update_or_create(
                     movie=movie,
                     caption=caption,
