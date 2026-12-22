@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171720"/><stop offset="1" stop-color="#29233a"/></linearGradient>
+    <linearGradient id="glow"><stop stop-color="#efad36"/><stop offset="1" stop-color="#f16d55"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1030" cy="80" r="280" fill="#5b436d" opacity=".25"/>
+  <circle cx="1060" cy="530" r="300" fill="#edaa38" opacity=".12"/>
+  <g transform="translate(100 175)">
+    <rect width="112" height="112" rx="28" fill="#f4b942"/>
+    <path d="M24 26h64v60H24z" fill="#171720"/>
+    <path d="m48 39 25 17-25 17z" fill="#f4b942"/>
+    <path d="M33 26v12m16-12v12m16-12v12m16-12v12M33 74v12m16-12v12m16-12v12m16-12v12" stroke="#f4b942" stroke-width="3"/>
+  </g>
+  <text x="100" y="390" fill="#fff" font-family="Arial,sans-serif" font-size="92" font-weight="700">MovieSpace</text>
+  <text x="105" y="460" fill="#d5d0dc" font-family="Arial,sans-serif" font-size="32">Discover films, cast, directors, and reviews</text>
+  <rect x="100" y="510" width="180" height="8" rx="4" fill="url(#glow)"/>
+</svg>

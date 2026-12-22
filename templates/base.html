@@ -5,12 +5,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}MovieSpace{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Explore films, cast, directors, and reviews on MovieSpace.{% endblock %}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MovieSpace">
+    <meta property="og:title" content="{% block og_title %}MovieSpace{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Explore films, cast, directors, and reviews on MovieSpace.{% endblock %}">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/moviespace-card.svg' %}">
+    <link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}">
     <link rel="stylesheet" href="{% static 'css/site.css' %}">
 </head>
 <body>
-
     {% include 'include/site_header.html' %}
-
     <main>
         {% if messages %}
             <div class="site-messages" aria-live="polite">

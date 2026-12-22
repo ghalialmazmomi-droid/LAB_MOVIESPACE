@@ -233,3 +233,4 @@ db.sqlite3
 !/media/movies/gallery/
 /media/movies/gallery/*
 !/media/movies/gallery/*.jpg
+/staticfiles/
