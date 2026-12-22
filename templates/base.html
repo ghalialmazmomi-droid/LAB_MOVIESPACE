@@ -11,7 +11,14 @@
     <meta property="og:title" content="{% block og_title %}MovieSpace{% endblock %}">
     <meta property="og:description" content="{% block og_description %}Explore films, cast, directors, and reviews on MovieSpace.{% endblock %}">
     <meta property="og:url" content="{{ request.build_absolute_uri }}">
-    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/moviespace-card.svg' %}">
+    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/moviespace-card.png' %}">
+    <meta property="og:image:alt" content="MovieSpace — discover films and the people behind them">
+    <meta property="og:image:width" content="1740">
+    <meta property="og:image:height" content="900">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MovieSpace">
+    <meta name="twitter:description" content="Explore films, cast, directors, and reviews on MovieSpace.">
+    <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/moviespace-card.png' %}">
     <link rel="icon" type="image/svg+xml" href="{% static 'images/favicon.svg' %}">
     <link rel="stylesheet" href="{% static 'css/site.css' %}">
 </head>
