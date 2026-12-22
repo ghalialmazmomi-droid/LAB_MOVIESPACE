@@ -218,6 +218,12 @@ class Command(BaseCommand):
             if local_poster.exists():
                 movie.featured_image = f"movies/poster-{slug}.jpg"
                 movie.save(update_fields=["featured_image"])
+            elif movie.featured_image:
+                # A stale ImageField path takes precedence over poster_url in
+                # Movie.image_url. Clear it when the uploaded file is missing,
+                # so the reliable hosted poster URL is used instead.
+                movie.featured_image = ""
+                movie.save(update_fields=["featured_image"])
             for caption, filename in MOVIE_GALLERY.get(item["title"], []):
                 local_gallery_image = settings.MEDIA_ROOT / "movies" / "gallery" / filename
                 if local_gallery_image.exists():
